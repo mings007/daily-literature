@@ -1,14 +1,5 @@
 [
   {
-    "title": "Ce <sup>3+</sup> ‐Mediated Self‐Calibrating NIR‐II Nanothermometer Enables Reliable Real‐Time In Vivo Temperature Monitoring",
-    "journal": "Angewandte Chemie",
-    "date": "2026-9-8",
-    "doi": "10.1002/ange.3323663",
-    "score": 49.0,
-    "url": "https://doi.org/10.1002/ange.3323663",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Precise temperature monitoring in living systems provides valuable insights into physiological processes, thereby motivating the development of luminescent nanothermometers for noninvasive thermometry. However, wavelength‐dependent tissue absorption and scattering inevitably distort luminescence signals, resulting in inaccurate temperature measurements. H"
-  },
-  {
     "title": "Rational Design of a Smart Phototheranostic Nanoagent Based on a NIR-II-Conjugated Polymer for Highly Tumor-Specific Multimodal Imaging-Guided Synergistic Therapy",
     "journal": "ACS Applied Materials &amp; Interfaces",
     "date": "2026-9-8",
@@ -16,6 +7,15 @@
     "score": 59.0,
     "url": "https://doi.org/10.1021/acsami.6c15282",
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Exploration of precise cancer therapy promotes the development of tumor microenvironment (TME)-responsive imaging-guided phototheranostic nanoagents. Currently, near-infrared-II (NIR-II, 1000−1700 nm) phototheranostic nanoagents are highly desired for deep and high-fidelity imaging. Besides, nontumor-specific imaging and some inherent physiological conditi"
+  },
+  {
+    "title": "Ce <sup>3+</sup> ‐Mediated Self‐Calibrating NIR‐II Nanothermometer Enables Reliable Real‐Time In Vivo Temperature Monitoring",
+    "journal": "Angewandte Chemie",
+    "date": "2026-9-8",
+    "doi": "10.1002/ange.3323663",
+    "score": 49.0,
+    "url": "https://doi.org/10.1002/ange.3323663",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Precise temperature monitoring in living systems provides valuable insights into physiological processes, thereby motivating the development of luminescent nanothermometers for noninvasive thermometry. However, wavelength‐dependent tissue absorption and scattering inevitably distort luminescence signals, resulting in inaccurate temperature measurements. H"
   },
   {
     "title": "Free Bubble-Assisted Interfacial Assembly of Amphiphilic NIR-II Small Molecules with Enhanced Fluorescence Brightness",
@@ -27,13 +27,13 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>The second near-infrared window (NIR-II, 1000–1700 nm) holds promise for in vivo bioimaging owing to its inherent advantages such as minimized background autofluorescence, reduced light scattering, and deep tissue penetration. Donor–acceptor–donor (D–A–D)-type small molecules have emerged as promising NIR-II fluorescent probes. However, their practical app"
   },
   {
-    "title": "NIR‐II Small‐Molecule Shuttle‐Like Nanoassemblies for Mild‐Temperature NIR‐II Photothermal Enhanced Cuproptosis/STING Activation and Cancer Immunotherapy",
-    "journal": "Small",
+    "title": "Correction to “A Single NIR‐II Laser‐Triggered Self‐Enhancing Photo/Enzyme‐Coupled Three‐in‐One Nanosystems for Breast Cancer Phototheranostics”",
+    "journal": "Advanced Healthcare Materials",
     "date": "2026-9-3",
-    "doi": "10.1002/smll.75620",
-    "score": 47.5,
-    "url": "https://doi.org/10.1002/smll.75620",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The risk of tumor recurrence and insufficient immune responses are formidable challenges for cancer therapy based on mild‐temperature second near‐infrared region (NIR‐II) photothermal therapy (PTT). Herein, we report a multifunctional NIR‐II phototheranostic agent (Cu‐P/MTO@BTS) that integrates shuttle‐like NIR‐II small‐molecule nanoassemblies with copper"
+    "doi": "10.1002/adhm.71614",
+    "score": 26.0,
+    "url": "https://doi.org/10.1002/adhm.71614",
+    "abstract": "（无摘要）"
   },
   {
     "title": "In Situ Monitoring of Stress‐Induced Hydrogen Peroxide in Plants Using NIR‐II Fluorescent Microneedles",
@@ -45,13 +45,13 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> In situ monitoring of plant responses to stress is one of the most challenging aspects of precision agriculture, and the dynamic control of crop growth according to fluctuating environmental factors. Although fluorescence imaging provides a nondestructive approach for monitoring stress‐related biomarkers, its performance is often hindered by the low abund"
   },
   {
-    "title": "Correction to “A Single NIR‐II Laser‐Triggered Self‐Enhancing Photo/Enzyme‐Coupled Three‐in‐One Nanosystems for Breast Cancer Phototheranostics”",
-    "journal": "Advanced Healthcare Materials",
+    "title": "NIR‐II Small‐Molecule Shuttle‐Like Nanoassemblies for Mild‐Temperature NIR‐II Photothermal Enhanced Cuproptosis/STING Activation and Cancer Immunotherapy",
+    "journal": "Small",
     "date": "2026-9-3",
-    "doi": "10.1002/adhm.71614",
-    "score": 26.0,
-    "url": "https://doi.org/10.1002/adhm.71614",
-    "abstract": "（无摘要）"
+    "doi": "10.1002/smll.75620",
+    "score": 47.5,
+    "url": "https://doi.org/10.1002/smll.75620",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The risk of tumor recurrence and insufficient immune responses are formidable challenges for cancer therapy based on mild‐temperature second near‐infrared region (NIR‐II) photothermal therapy (PTT). Herein, we report a multifunctional NIR‐II phototheranostic agent (Cu‐P/MTO@BTS) that integrates shuttle‐like NIR‐II small‐molecule nanoassemblies with copper"
   },
   {
     "title": "Synergistic Linkage Engineering in Donor–Acceptor Covalent Organic Frameworks for NIR-II Absorption and Efficient Photothermal Conversion",
@@ -81,15 +81,6 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Programmed death-ligand 1 (PD-L1) is a dynamic biomarker relevant to radiotherapy and immunotherapy, motivating the development of noninvasive approaches for longitudinal assessment. Here we report a PD-L1–targeted near-infrared II (NIR-II) fluorescent probe, PNF-ICG, generated by conjugating a cyclic PD-L1–binding peptide (PNF) with indocyanine green. PNF"
   },
   {
-    "title": "Pulsed NIR‐II Activated Arsenic‐Doped Black Phosphorus for Pyroelectric Dynamic Therapy‐Chemotherapy Synergistic Tumor Treatment",
-    "journal": "Advanced Functional Materials",
-    "date": "2026-9-23",
-    "doi": "10.1002/adfm.78609",
-    "score": 48.5,
-    "url": "https://doi.org/10.1002/adfm.78609",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Pyroelectric materials can generate an internal electric potential under temperature fluctuations, sustaining charge separation for reactive oxygen species (ROS) production. Black phosphorus (BP) is attractive for photonic therapy due to its intrinsic photothermal and pyroelectric properties, yet its translation is limited by poor physiological stability, "
-  },
-  {
     "title": "UVC‐to‐NIR‐II Ultra‐Broadband Response Photochromism of Stilbene Enabled by Donor‐Acceptor Complexation Strategy Through One‐Step Mechanochemical Synthesis",
     "journal": "Advanced Optical Materials",
     "date": "2026-9-23",
@@ -97,6 +88,15 @@
     "score": 37.0,
     "url": "https://doi.org/10.1002/adom.71832",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> We introduce a supramolecular approach to substantially expand the response wavelength of photoswitchable stilbene( <jats:italic>E</jats:italic> ) from UVC (274 nm) to NIR‐II (1064 nm) region, which doesn't depend on <jats:italic>E</jats:italic> ‐to‐ <jats:italic>Z</jats:italic> photoisomerization. Stilbene( <jats:italic>E</jats:italic> ) acts as an elect"
+  },
+  {
+    "title": "Pulsed NIR‐II Activated Arsenic‐Doped Black Phosphorus for Pyroelectric Dynamic Therapy‐Chemotherapy Synergistic Tumor Treatment",
+    "journal": "Advanced Functional Materials",
+    "date": "2026-9-23",
+    "doi": "10.1002/adfm.78609",
+    "score": 48.5,
+    "url": "https://doi.org/10.1002/adfm.78609",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Pyroelectric materials can generate an internal electric potential under temperature fluctuations, sustaining charge separation for reactive oxygen species (ROS) production. Black phosphorus (BP) is attractive for photonic therapy due to its intrinsic photothermal and pyroelectric properties, yet its translation is limited by poor physiological stability, "
   },
   {
     "title": "Heteroatom Acceptor Engineering Boosts NIR‑II Phototheranostics of Quinoid–Donor–Acceptor Semiconducting Polymers",
@@ -162,15 +162,6 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>To address the bottlenecks of poor tumor specificity and compromised photodynamic therapeutic efficacy caused by the hypoxic microenvironment in solid hepatocellular carcinoma (HCC), a water-soluble NIR-II thioxanthene probe with galactose targeting and carboxylesterase (CE)-activatable property was synthesized via esterification in this work. The galactos"
   },
   {
-    "title": "Sulfur‐Mediated Hollow Engineering FeSe <sub>2</sub> /CuCoSe <sub>2</sub> Heterojunction Nanozyme for Synergistic NIR‐II Photothermal/Enzymatic Therapy",
-    "journal": "Small",
-    "date": "2026-9-12",
-    "doi": "10.1002/smll.75732",
-    "score": 52.5,
-    "url": "https://doi.org/10.1002/smll.75732",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The facile construction of high‐performance photothermal nanozymes that simultaneously possess hollow architectures and heterojunction structures is highly appealing for tumor therapy. Herein, sulfur‐mediated hollow engineering was used to fabricate S‐FeSe <jats:sub>2</jats:sub> /CuCoSe <jats:sub>2</jats:sub> heterojunction nanozymes via one‐step hydrothe"
-  },
-  {
     "title": "Design and Synthesis of Highly Stable N2O2-Type Azadipyrromethene NIR-II Dyes",
     "journal": "The Journal of Organic Chemistry",
     "date": "2026-9-12",
@@ -180,13 +171,13 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>N2O2-type azadipyrromethenes represent an important class of near-infrared (NIR) dyes that typically exhibit absorption below 900 nm. It is of great significance to extend their absorption beyond 900 nm. In this work, eight N2O2-type Zn (II)/Ni (II) azadipyrromethene NIR dyes with excellent solubility (&amp;gt;4 mg mL–1 in CHCl3) were synthesized and chara"
   },
   {
-    "title": "A Dual-Activatable Direct NIR-II Chemiluminescent Probe for High-Contrast Bioimaging In Vivo",
-    "journal": "CCS Chemistry",
-    "date": "2026-9-11",
-    "doi": "10.31635/ccschem.026.202608314",
-    "score": 26.0,
-    "url": "https://doi.org/10.31635/ccschem.026.202608314",
-    "abstract": "（无摘要）"
+    "title": "Sulfur‐Mediated Hollow Engineering FeSe <sub>2</sub> /CuCoSe <sub>2</sub> Heterojunction Nanozyme for Synergistic NIR‐II Photothermal/Enzymatic Therapy",
+    "journal": "Small",
+    "date": "2026-9-12",
+    "doi": "10.1002/smll.75732",
+    "score": 52.5,
+    "url": "https://doi.org/10.1002/smll.75732",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The facile construction of high‐performance photothermal nanozymes that simultaneously possess hollow architectures and heterojunction structures is highly appealing for tumor therapy. Herein, sulfur‐mediated hollow engineering was used to fabricate S‐FeSe <jats:sub>2</jats:sub> /CuCoSe <jats:sub>2</jats:sub> heterojunction nanozymes via one‐step hydrothe"
   },
   {
     "title": "AT1R-mediated NIR-II/PA imaging-guided iCM exosome therapy for myocardial ischemia revascularization",
@@ -198,13 +189,13 @@
     "abstract": "<jats:p>Ischemic heart disease remains a leading cause of global mortality, primarily driven by myocardial infarction and subsequent ischemia–reperfusion injury (MI/RI) following coronary artery occlusion. This highlights a critical unmet clinical need for integrated strategies that enable both timely intervention during the acute phase and precise postinjury assessment of myocardial damage. Here,"
   },
   {
-    "title": "Kinetic assembly tuning NIR-II cyanine aggregated states: Remarkable photothermal-mediated sustained retention in orthotopic hepatoma",
-    "journal": "Science Advances",
+    "title": "A Dual-Activatable Direct NIR-II Chemiluminescent Probe for High-Contrast Bioimaging In Vivo",
+    "journal": "CCS Chemistry",
     "date": "2026-9-11",
-    "doi": "10.1126/sciadv.aeh4271",
-    "score": 49.5,
-    "url": "https://doi.org/10.1126/sciadv.aeh4271",
-    "abstract": "<jats:p>Conventional photothermal nanotheranostics suffer from fluorescence quenching caused by energy transfer between imaging and photothermal agents. Although unimolecular nanotheranostic systems circumvents the issue, it remains inadequate for generating substantial fluorescence and photothermal effects simultaneously under single-wavelength excitation. Herein, we develop a molecular aggregati"
+    "doi": "10.31635/ccschem.026.202608314",
+    "score": 26.0,
+    "url": "https://doi.org/10.31635/ccschem.026.202608314",
+    "abstract": "（无摘要）"
   },
   {
     "title": "A Single‐Wavelength Ratiometric NIR‐II Nanoprobe for Real‐Time Imaging of Neuroinflammation and BBB Disruption in Traumatic Brain Injury",
@@ -214,6 +205,15 @@
     "score": 36.0,
     "url": "https://doi.org/10.1002/adom.71769",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Traumatic brain injury (TBI) is a major cause of death and disability in children and young adults, leading to long‐term motor and cognitive dysfunction and neurodegeneration. Its pathological process is primarily driven by secondary neuroinflammation and oxidative stress. However, current clinical imaging lacks the resolution for real‐time monitoring of "
+  },
+  {
+    "title": "Kinetic assembly tuning NIR-II cyanine aggregated states: Remarkable photothermal-mediated sustained retention in orthotopic hepatoma",
+    "journal": "Science Advances",
+    "date": "2026-9-11",
+    "doi": "10.1126/sciadv.aeh4271",
+    "score": 49.5,
+    "url": "https://doi.org/10.1126/sciadv.aeh4271",
+    "abstract": "<jats:p>Conventional photothermal nanotheranostics suffer from fluorescence quenching caused by energy transfer between imaging and photothermal agents. Although unimolecular nanotheranostic systems circumvents the issue, it remains inadequate for generating substantial fluorescence and photothermal effects simultaneously under single-wavelength excitation. Herein, we develop a molecular aggregati"
   },
   {
     "title": "Programmable Organic A2S-TT NPs for NIR-II/Photoacoustic Imaging-Enabled Precision Therapy",
@@ -234,6 +234,15 @@
     "abstract": "（无摘要）"
   },
   {
+    "title": "A New Class of Bond-Length-Engineered Transition-Metal-Doped Nanocrystals with Tunable NIR-II Absorption and Emission",
+    "journal": "Journal of the American Chemical Society",
+    "date": "2026-8-8",
+    "doi": "10.1021/jacs.6c11340",
+    "score": 41.5,
+    "url": "https://doi.org/10.1021/jacs.6c11340",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Developing luminescent probes with tunable absorption and emission in the second near-infrared (NIR-II) or shortwave infrared (SWIR) region (1000–2500 nm) is essential for advanced photonic technologies, as this region offers dramatically reduced photon scattering in complex media and intrinsic compatibility with optical communication bands. Here, we repor"
+  },
+  {
     "title": "Giant Compressed Mo Blue Wheel {Mo <sub>118</sub> }: A Molecular Photothermal Agent for High‐Effective NIR‐II Chemo‐Photothermal Therapy",
     "journal": "Angewandte Chemie International Edition",
     "date": "2026-8-8",
@@ -250,15 +259,6 @@
     "score": 54.0,
     "url": "https://doi.org/10.1002/ange.9216648",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The rational construction of well‐defined polyoxometalate (POM)‐based second near‐infrared (NIR‐II) molecular photothermal agents (PTAs) and the elucidation of their structure‐activity relationships are crucial, but remain unresolved. Herein, we report a decameric molybdenum blue (MB) wheel {Mo <jats:sub>118</jats:sub> }, comprising a {Mo <jats:sub>112</j"
-  },
-  {
-    "title": "A New Class of Bond-Length-Engineered Transition-Metal-Doped Nanocrystals with Tunable NIR-II Absorption and Emission",
-    "journal": "Journal of the American Chemical Society",
-    "date": "2026-8-8",
-    "doi": "10.1021/jacs.6c11340",
-    "score": 41.5,
-    "url": "https://doi.org/10.1021/jacs.6c11340",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Developing luminescent probes with tunable absorption and emission in the second near-infrared (NIR-II) or shortwave infrared (SWIR) region (1000–2500 nm) is essential for advanced photonic technologies, as this region offers dramatically reduced photon scattering in complex media and intrinsic compatibility with optical communication bands. Here, we repor"
   },
   {
     "title": "Engineering Mg-doped CoMo-LDH as an efficient sensitizer for NIR-II light-enhanced photo-sonodynamic therapy and immune activation",
@@ -280,15 +280,6 @@
   },
   {
     "title": "A General Design of Compact “Zero‐On” NIR‐II Photoacoustic Dyes for High‐Fidelity Imaging",
-    "journal": "Angewandte Chemie International Edition",
-    "date": "2026-8-6",
-    "doi": "10.1002/anie.7119524",
-    "score": 47.5,
-    "url": "https://doi.org/10.1002/anie.7119524",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Near‐infrared‐II (1000–1700 nm) photoacoustic imaging enables deep‐tissue visualization with high spatial precision but lacks organic probes integrating general design, reduced molecular complexity, and high‐fidelity in vivo signal output. Herein, we present a general building‐block design for ultralow‐molecular‐weight “zero‐on” near‐infrared‐II photoacou"
-  },
-  {
-    "title": "A General Design of Compact “Zero‐On” NIR‐II Photoacoustic Dyes for High‐Fidelity Imaging",
     "journal": "Angewandte Chemie",
     "date": "2026-8-6",
     "doi": "10.1002/ange.7119524",
@@ -297,22 +288,13 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Near‐infrared‐II (1000–1700 nm) photoacoustic imaging enables deep‐tissue visualization with high spatial precision but lacks organic probes integrating general design, reduced molecular complexity, and high‐fidelity in vivo signal output. Herein, we present a general building‐block design for ultralow‐molecular‐weight “zero‐on” near‐infrared‐II photoacou"
   },
   {
-    "title": "Metallomacrocyclic Ligands Stabilized Icosahedral Superatomic Nanoclusters With NIR‐I to NIR‐II Phosphorescence Modulation",
+    "title": "A General Design of Compact “Zero‐On” NIR‐II Photoacoustic Dyes for High‐Fidelity Imaging",
     "journal": "Angewandte Chemie International Edition",
-    "date": "2026-8-5",
-    "doi": "10.1002/anie.3046030",
-    "score": 38.5,
-    "url": "https://doi.org/10.1002/anie.3046030",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Coinage metal nanoclusters with near‐infrared‐II (NIR‐II, <jats:italic>λ</jats:italic> <jats:sub>PL</jats:sub> &gt; 1000 nm) photoluminescence hold great promise for biological applications. Here, we report the first icosahedral M <jats:sub>13</jats:sub> cluster exhibiting NIR‐II phosphorescence, achieved through an unprecedented metallomacrocyclic ligand"
-  },
-  {
-    "title": "In situ NIR-IIb imaging of endogenous H2S signaling for high-resolution abiotic stress visualization in plants",
-    "journal": "Nature Communications",
-    "date": "2026-8-5",
-    "doi": "10.1038/s41467-026-76449-9",
-    "score": 30.0,
-    "url": "https://doi.org/10.1038/s41467-026-76449-9",
-    "abstract": "（无摘要）"
+    "date": "2026-8-6",
+    "doi": "10.1002/anie.7119524",
+    "score": 47.5,
+    "url": "https://doi.org/10.1002/anie.7119524",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Near‐infrared‐II (1000–1700 nm) photoacoustic imaging enables deep‐tissue visualization with high spatial precision but lacks organic probes integrating general design, reduced molecular complexity, and high‐fidelity in vivo signal output. Herein, we present a general building‐block design for ultralow‐molecular‐weight “zero‐on” near‐infrared‐II photoacou"
   },
   {
     "title": "Single‐Atom C‐to‐N Editing Unlocks Bright NIR‐II J‐Aggregates for Imaging Lymphatic Metastasis",
@@ -342,6 +324,15 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Atherosclerosis (AS) is a risk factor for various cardiovascular diseases (CVD), and early diagnosis and plaque removal are challenges in the management of AS and CVD. To address these challenges, we designed a tungsten‑doped polydopamine nanoparticle (W‐PDA NPs). The near‐infrared (NIR) optical absorption and enzymatic properties of W‐PDA were tuned by a"
   },
   {
+    "title": "Single‐Atom C‐to‐N Editing Unlocks Bright NIR‐II J‐Aggregates for Imaging Lymphatic Metastasis",
+    "journal": "Angewandte Chemie International Edition",
+    "date": "2026-8-5",
+    "doi": "10.1002/anie.5207784",
+    "score": 55.5,
+    "url": "https://doi.org/10.1002/anie.5207784",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The development of near‐infrared II (NIR‐II) J‐aggregates is hindered by a lack of rational design guidelines. Here we show that single‐atom C‐to‐N skeletal editing in hemicyanine dyes precisely regulates intramolecular charge distribution and intermolecular packing, thereby allowing efficient formation of bright NIR‐II J‐aggregates. Systematic acceptor e"
+  },
+  {
     "title": "Spatiotemporal-switchable 2D NIR-II single-atom nanozyme for single-cell–level surgical navigation and glioblastoma phototherapy",
     "journal": "Science Translational Medicine",
     "date": "2026-8-5",
@@ -351,13 +342,22 @@
     "abstract": "<jats:p> Single-cell–level resolution tumor therapy represents an advanced strategy against glioblastoma but lacks suitable theranostic agents. Here, we developed a spatiotemporal-switchable, two-dimensional (2D), bismuthene-based second near-infrared window (NIR-II) nanozyme. In this platform, the bismuthene scaffold simultaneously directed the assembly of indocyanine green (ICG) into ordered <ja"
   },
   {
-    "title": "Single‐Atom C‐to‐N Editing Unlocks Bright NIR‐II J‐Aggregates for Imaging Lymphatic Metastasis",
+    "title": "Metallomacrocyclic Ligands Stabilized Icosahedral Superatomic Nanoclusters With NIR‐I to NIR‐II Phosphorescence Modulation",
     "journal": "Angewandte Chemie International Edition",
     "date": "2026-8-5",
-    "doi": "10.1002/anie.5207784",
-    "score": 55.5,
-    "url": "https://doi.org/10.1002/anie.5207784",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> The development of near‐infrared II (NIR‐II) J‐aggregates is hindered by a lack of rational design guidelines. Here we show that single‐atom C‐to‐N skeletal editing in hemicyanine dyes precisely regulates intramolecular charge distribution and intermolecular packing, thereby allowing efficient formation of bright NIR‐II J‐aggregates. Systematic acceptor e"
+    "doi": "10.1002/anie.3046030",
+    "score": 38.5,
+    "url": "https://doi.org/10.1002/anie.3046030",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Coinage metal nanoclusters with near‐infrared‐II (NIR‐II, <jats:italic>λ</jats:italic> <jats:sub>PL</jats:sub> &gt; 1000 nm) photoluminescence hold great promise for biological applications. Here, we report the first icosahedral M <jats:sub>13</jats:sub> cluster exhibiting NIR‐II phosphorescence, achieved through an unprecedented metallomacrocyclic ligand"
+  },
+  {
+    "title": "In situ NIR-IIb imaging of endogenous H2S signaling for high-resolution abiotic stress visualization in plants",
+    "journal": "Nature Communications",
+    "date": "2026-8-5",
+    "doi": "10.1038/s41467-026-76449-9",
+    "score": 30.0,
+    "url": "https://doi.org/10.1038/s41467-026-76449-9",
+    "abstract": "（无摘要）"
   },
   {
     "title": "Boosted Energy Migration System in NIR‐IIc Rare‐Earth Nanoprobe for Deep‐Tissue Multiplexed Bioimaging",
@@ -379,20 +379,20 @@
   },
   {
     "title": "Precise Surgical Navigation of Endometriosis via NIR‐II Fluorescence Imaging With a Semiconducting Polymeric Probe",
-    "journal": "Angewandte Chemie",
-    "date": "2026-8-24",
-    "doi": "10.1002/ange.2407891",
-    "score": 59.5,
-    "url": "https://doi.org/10.1002/ange.2407891",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Endometriosis is a prevalent gynecological disorder characterized by ectopic growth of endometrial‐like tissue, often causing chronic pain, infertility, and systemic inflammation. Accurate detection and complete surgical resection remain challenging because lesions are frequently small, multifocal, and visually ambiguous. Fluorescence imaging in the second"
-  },
-  {
-    "title": "Precise Surgical Navigation of Endometriosis via NIR‐II Fluorescence Imaging With a Semiconducting Polymeric Probe",
     "journal": "Angewandte Chemie International Edition",
     "date": "2026-8-24",
     "doi": "10.1002/anie.2407891",
     "score": 59.5,
     "url": "https://doi.org/10.1002/anie.2407891",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Endometriosis is a prevalent gynecological disorder characterized by ectopic growth of endometrial‐like tissue, often causing chronic pain, infertility, and systemic inflammation. Accurate detection and complete surgical resection remain challenging because lesions are frequently small, multifocal, and visually ambiguous. Fluorescence imaging in the second"
+  },
+  {
+    "title": "Precise Surgical Navigation of Endometriosis via NIR‐II Fluorescence Imaging With a Semiconducting Polymeric Probe",
+    "journal": "Angewandte Chemie",
+    "date": "2026-8-24",
+    "doi": "10.1002/ange.2407891",
+    "score": 59.5,
+    "url": "https://doi.org/10.1002/ange.2407891",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Endometriosis is a prevalent gynecological disorder characterized by ectopic growth of endometrial‐like tissue, often causing chronic pain, infertility, and systemic inflammation. Accurate detection and complete surgical resection remain challenging because lesions are frequently small, multifocal, and visually ambiguous. Fluorescence imaging in the second"
   },
   {
@@ -423,15 +423,6 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Organic fluorophores operating in the second near-infrared window (NIR-II, 900–1700 nm) are plagued by low quantum yields (QYs) and diminished brightness in aqueous media. To address this challenge, we proposed a strategy of regulating the activation energy for aggregates transformation to achieve high-brightness NIR-II J-aggregates. Three aza-boron-dipyrr"
   },
   {
-    "title": "Targeted NIR‐II Photothermal Therapy Enabled by Bioorthogonal Click Reaction With Olympicenyl Radical Nanoparticles",
-    "journal": "Advanced Healthcare Materials",
-    "date": "2026-8-16",
-    "doi": "10.1002/adhm.71597",
-    "score": 50.0,
-    "url": "https://doi.org/10.1002/adhm.71597",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> This study presents an application of delocalized hydrocarbon neutral monoradical, an olympicenyl radical ( <jats:bold>OR6</jats:bold> ), as a high‐performance organic photothermal agent (PTA) for targeted photothermal therapy (PTT). By encapsulating <jats:bold>OR6</jats:bold> into functionalized nanoparticles (d <jats:bold>OR6</jats:bold> ‐NPs), a remark"
-  },
-  {
     "title": "NIR-II Dynamic Cerebrovascular Imaging for Integrated Evaluation of Infarction- and Edema-Related Injury after Stroke",
     "journal": "Research",
     "date": "2026-8-16",
@@ -439,6 +430,15 @@
     "score": 24.0,
     "url": "https://doi.org/10.34133/research.1422",
     "abstract": "（无摘要）"
+  },
+  {
+    "title": "Targeted NIR‐II Photothermal Therapy Enabled by Bioorthogonal Click Reaction With Olympicenyl Radical Nanoparticles",
+    "journal": "Advanced Healthcare Materials",
+    "date": "2026-8-16",
+    "doi": "10.1002/adhm.71597",
+    "score": 50.0,
+    "url": "https://doi.org/10.1002/adhm.71597",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> This study presents an application of delocalized hydrocarbon neutral monoradical, an olympicenyl radical ( <jats:bold>OR6</jats:bold> ), as a high‐performance organic photothermal agent (PTA) for targeted photothermal therapy (PTT). By encapsulating <jats:bold>OR6</jats:bold> into functionalized nanoparticles (d <jats:bold>OR6</jats:bold> ‐NPs), a remark"
   },
   {
     "title": "A Powerful NIR-II AIEgen for Efficient Photothermal Eradication of Multidrug-Resistant Bacterial Biofilms and Liver Abscesses",
@@ -495,13 +495,13 @@
     "abstract": "（无摘要）"
   },
   {
-    "title": "Blue-light-excitable NIR-II luminescence in Fe3+-activated sulfide phosphors through tailored d-p orbital hybridization",
-    "journal": "Nature Communications",
+    "title": "NIR‐II Cyanine Probes for Wash‐Free Labeling of Biomimetic Nanovesicles With Image‐Guided Mild Photothermal‐Immunotherapy of Glioblastoma",
+    "journal": "Advanced Healthcare Materials",
     "date": "2026-12-3",
-    "doi": "10.1038/s41467-026-79756-3",
-    "score": 28.0,
-    "url": "https://doi.org/10.1038/s41467-026-79756-3",
-    "abstract": "（无摘要）"
+    "doi": "10.1002/adhm.72057",
+    "score": 47.5,
+    "url": "https://doi.org/10.1002/adhm.72057",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Biomimetic nanovesicles that can cross the blood–brain barrier (BBB) and modulate immunosuppressive tumor microenvironment are promising for glioblastoma treatment. Although visible/NIR‐I cyanine‐based membrane probes (MPs) are popular for tracing nanovesicles to deliver drugs to various diseases, including glioblastoma, NIR‐II wash‐free cyanine‐based MPs"
   },
   {
     "title": "Construction of an MAO-B-Responsive UCL/NIR-II Multichannel Luminescent Platform for Liver Fibrosis Monitoring and Drug Screening",
@@ -513,6 +513,15 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Early diagnosis and timely treatment of liver fibrosis are essential to prevent irreversible liver damage. Monoamine oxidase B (MAO-B) is a potential biomarker of liver fibrosis, but existing MAO-B-responsive fluorescent probes suffer from limited tissue penetration and strong biological autofluorescence. Here, we report a multichannel luminescence platfor"
   },
   {
+    "title": "Blue-light-excitable NIR-II luminescence in Fe3+-activated sulfide phosphors through tailored d-p orbital hybridization",
+    "journal": "Nature Communications",
+    "date": "2026-12-3",
+    "doi": "10.1038/s41467-026-79756-3",
+    "score": 28.0,
+    "url": "https://doi.org/10.1038/s41467-026-79756-3",
+    "abstract": "（无摘要）"
+  },
+  {
     "title": "De Novo Design of J‐Aggregated Photosensitizers for NIR‐II Fluorescence Imaging‐Guided Photoimmunotherapy and Tumor Metastasis Inhibition",
     "journal": "Advanced Functional Materials",
     "date": "2026-12-3",
@@ -522,15 +531,6 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Fluorescence imaging‐guided photoimmunotherapy has attracted increasing attention due to its spatiotemporal controllability, negligible side effects, and high target specificity. However, efficient photosensitizers for near‐infrared II (NIR‐II) fluorescence imaging‐guided photoimmunotherapy are still lacking. In this work, via de novo design, six photosens"
   },
   {
-    "title": "NIR‐II Cyanine Probes for Wash‐Free Labeling of Biomimetic Nanovesicles With Image‐Guided Mild Photothermal‐Immunotherapy of Glioblastoma",
-    "journal": "Advanced Healthcare Materials",
-    "date": "2026-12-3",
-    "doi": "10.1002/adhm.72057",
-    "score": 47.5,
-    "url": "https://doi.org/10.1002/adhm.72057",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Biomimetic nanovesicles that can cross the blood–brain barrier (BBB) and modulate immunosuppressive tumor microenvironment are promising for glioblastoma treatment. Although visible/NIR‐I cyanine‐based membrane probes (MPs) are popular for tracing nanovesicles to deliver drugs to various diseases, including glioblastoma, NIR‐II wash‐free cyanine‐based MPs"
-  },
-  {
     "title": "NIR-II-Responsive Polydextran/Gelatin/Carbon Nanotube Nanocomposite Hydrogels for Controlled Bacteriophage Delivery",
     "journal": "ACS Applied Polymer Materials",
     "date": "2026-12-2",
@@ -538,6 +538,42 @@
     "score": 43.0,
     "url": "https://doi.org/10.1021/acsapm.6c03386",
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Bacteriophage therapy offers a selective and specific approach to treating bacterial infections by eliminating target bacteria while preserving the commensal microbiota. However, developing biomaterial platforms that enable controlled phage release while maintaining structural integrity and phage bioactivity remains challenging. In particular, externally r"
+  },
+  {
+    "title": "Design of Oxygen-Bridging and Donor-Modification-Stable Organic Radical NIR-II Fluorophores for Mild Phototheranostics <i>via</i> PROTAC-Mediated Heat Shock Protein Inhibition",
+    "journal": "ACS Applied Materials &amp; Interfaces",
+    "date": "2026-12-15",
+    "doi": "10.1021/acsami.6c19020",
+    "score": 66.0,
+    "url": "https://doi.org/10.1021/acsami.6c19020",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Stable organic radical small molecules have gained significant interest in tumor theranostics. However, their complex structure−property relationships make rational molecular design challenging. Herein, intramolecular locking and donor engineering strategies were adopted. Machine learning was employed to efficiently screen high-performance radical fluoroph"
+  },
+  {
+    "title": "Activatable NIR-II Imaging-Guided Sono-Immunotherapy Reprograms Lactate and Metal Homeostasis for Glioblastoma Treatment",
+    "journal": "ACS Nano",
+    "date": "2026-12-15",
+    "doi": "10.1021/acsnano.6c20043",
+    "score": 46.0,
+    "url": "https://doi.org/10.1021/acsnano.6c20043",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>The immunotherapy of glioblastoma (GBM) faces significant challenge due to its infiltrative nature, metabolic resilience, and severe immunosuppressive microenvironment. Here, we report an activatable NIR-II sono-immunotherapeutic platform that seamlessly integrates tumor-specific imaging, ultrasound-triggered oxidative therapy, and lactate metabolic interv"
+  },
+  {
+    "title": "NIR-II Single-Molecule Detection on a Portable Spectrometer with Fluorescence-Free Surface-Enhanced Resonance Raman Scattering",
+    "journal": "Nano Letters",
+    "date": "2026-12-14",
+    "doi": "10.1021/acs.nanolett.6c04701",
+    "score": 42.0,
+    "url": "https://doi.org/10.1021/acs.nanolett.6c04701",
+    "abstract": "Despite the significant advantages of second near-infrared (NIR-II) sensing and imaging, single-molecule detection (SMD) in this long-wavelength energy regime remains almost unexplored. Here, we present the first experimental demonstration of single-molecule surface-enhanced resonance Raman scattering (SERRS) using fluorescence-free nickel bis(dithiolene) model molecules in NIR-II. The nonfluoresc"
+  },
+  {
+    "title": "Coordination–Redox Duality at Cerium-Engineered Quantum-Dot Interfaces Enables NIR-II Molecular Sensing and Stress Mitigation in Plants",
+    "journal": "Journal of the American Chemical Society",
+    "date": "2026-12-14",
+    "doi": "10.1021/jacs.6c20149",
+    "score": 43.0,
+    "url": "https://doi.org/10.1021/jacs.6c20149",
+    "abstract": "The optical robustness that renders semiconductor quantum dots (QDs) powerful fluorescent reporters also complicates their use as chemical sensors, where molecular recognition must perturb an otherwise stable emissive state. Here, we engineer a mixed-valence cerium interface on second near-infrared (NIR-II)-emitting Ag2S QDs that integrates coordination-mediated molecular sensing with redox reacti"
   },
   {
     "title": "Molecular isomerization drives H-type dimeric π-π stacking and unlocks bright NIR-II emission for efficient photothermal therapy",
@@ -577,20 +613,20 @@
   },
   {
     "title": "Intrinsic Redox‐Responsive NIR‐II Lanthanide Luminescent Nanoprobes Enabled by Phonon‐Assisted Cooperative Quenching for Reversible Redox Imaging In Vivo",
-    "journal": "Angewandte Chemie International Edition",
-    "date": "2026-11-6",
-    "doi": "10.1002/anie.7857715",
-    "score": 50.0,
-    "url": "https://doi.org/10.1002/anie.7857715",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Lanthanide nanoparticles (LnNPs) are photostable second near‐infrared window (NIR‐II) emitters well suited to long‐term redox imaging. However, responsive LnNP nanoprobes generally require surface‐installed molecular recognition components to transduce chemical changes into luminescence signals, which may introduce additional functionalization complexity "
-  },
-  {
-    "title": "Intrinsic Redox‐Responsive NIR‐II Lanthanide Luminescent Nanoprobes Enabled by Phonon‐Assisted Cooperative Quenching for Reversible Redox Imaging In Vivo",
     "journal": "Angewandte Chemie",
     "date": "2026-11-6",
     "doi": "10.1002/ange.7857715",
     "score": 50.0,
     "url": "https://doi.org/10.1002/ange.7857715",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Lanthanide nanoparticles (LnNPs) are photostable second near‐infrared window (NIR‐II) emitters well suited to long‐term redox imaging. However, responsive LnNP nanoprobes generally require surface‐installed molecular recognition components to transduce chemical changes into luminescence signals, which may introduce additional functionalization complexity "
+  },
+  {
+    "title": "Intrinsic Redox‐Responsive NIR‐II Lanthanide Luminescent Nanoprobes Enabled by Phonon‐Assisted Cooperative Quenching for Reversible Redox Imaging In Vivo",
+    "journal": "Angewandte Chemie International Edition",
+    "date": "2026-11-6",
+    "doi": "10.1002/anie.7857715",
+    "score": 50.0,
+    "url": "https://doi.org/10.1002/anie.7857715",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Lanthanide nanoparticles (LnNPs) are photostable second near‐infrared window (NIR‐II) emitters well suited to long‐term redox imaging. However, responsive LnNP nanoprobes generally require surface‐installed molecular recognition components to transduce chemical changes into luminescence signals, which may introduce additional functionalization complexity "
   },
   {
@@ -675,15 +711,6 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Accurate identification of metastatic lymph nodes (LNs) remains a major challenge in esophageal squamous cell carcinoma (ESCC) surgery. Single‐cell RNA sequencing and multiplex immunohistochemistry reveal enrichment of fibroblast growth factor receptor 2 (FGFR2) in metastatic LNs, providing a clinically informed target for molecular imaging. Guided by this"
   },
   {
-    "title": "A Perspective on NIR-II-Responsive Nanocomposite Hydrogels for On-Demand Drug Delivery",
-    "journal": "ACS Applied Nano Materials",
-    "date": "2026-11-25",
-    "doi": "10.1021/acsanm.6c03645",
-    "score": 43.0,
-    "url": "https://doi.org/10.1021/acsanm.6c03645",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Second near-infrared (NIR-II)-responsive nanocomposite hydrogels have emerged as promising platforms for remotely controlled drug delivery. Advances in nanomaterial engineering and dynamic hydrogel design have enabled precise, externally regulated, and multifunctional control over therapeutic delivery. This article highlights representative photothermal ma"
-  },
-  {
     "title": "Regio-isomerization boosts NIR-II photothermal conversion and multimodal imaging in conjugated polymer nanoparticles for effective cancer therapy",
     "journal": "Journal of Materials Chemistry B",
     "date": "2026-11-25",
@@ -693,6 +720,15 @@
     "abstract": "), achieving tumor regression without detectable systemic toxicity. This work establishes regio-isomerization as a powerful molecular design paradigm for developing high-performance NIR-II organic phototheranostic agents, opening new avenues for multimodal imaging-guided cancer therapy."
   },
   {
+    "title": "A Perspective on NIR-II-Responsive Nanocomposite Hydrogels for On-Demand Drug Delivery",
+    "journal": "ACS Applied Nano Materials",
+    "date": "2026-11-25",
+    "doi": "10.1021/acsanm.6c03645",
+    "score": 43.0,
+    "url": "https://doi.org/10.1021/acsanm.6c03645",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Second near-infrared (NIR-II)-responsive nanocomposite hydrogels have emerged as promising platforms for remotely controlled drug delivery. Advances in nanomaterial engineering and dynamic hydrogel design have enabled precise, externally regulated, and multifunctional control over therapeutic delivery. This article highlights representative photothermal ma"
+  },
+  {
     "title": "NIR-II Bright Metal–Organic Framework Platform for Dual Deep-Tissue Tumor Imaging and Efficient Photothermal Therapy",
     "journal": "ACS Applied Bio Materials",
     "date": "2026-11-25",
@@ -700,24 +736,6 @@
     "score": 60.5,
     "url": "https://doi.org/10.1021/acsabm.6c02115",
     "abstract": "Theranostic metal-organic frameworks (MOFs) have emerged as promising nanoplatforms for cancer and other disease treatment, and their combination with second near-infrared (NIR-II) fluorescence has opened many functional possibilities for simultaneous imaging and therapy. However, synthesizing NIR-II fluorescent MOFs that combine high brightness with strong absorbance remains a significant challen"
-  },
-  {
-    "title": "NIR-II polymethine fluorophores for brain theranostics: Molecular design, photophysical optimization, and biomedical applications",
-    "journal": "Coordination Chemistry Reviews",
-    "date": "2026-11-23",
-    "doi": "10.1016/j.ccr.2026.218800",
-    "score": 24.0,
-    "url": "https://doi.org/10.1016/j.ccr.2026.218800",
-    "abstract": "（无摘要）"
-  },
-  {
-    "title": "Heteroatom‐Modulated Aggregation of Diketopyrrolopyrrole Derivatives by Single‐Atom Substitution to Construct NIR‐II‐Absorbing Photothermal Agents With Over 90% Efficiency",
-    "journal": "Angewandte Chemie Int. Ed.",
-    "date": "2026-11-23",
-    "doi": "10.1002/anie.anie-26-23101",
-    "score": 30.0,
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.anie-26-23101?af=R",
-    "abstract": "Angewandte Chemie International Edition, EarlyView."
   },
   {
     "title": "Heteroatom‐Modulated Aggregation of Diketopyrrolopyrrole Derivatives by Single‐Atom Substitution to Construct NIR‐II‐Absorbing Photothermal Agents With Over 90% Efficiency",
@@ -738,6 +756,24 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p> Near‐infrared‐II (NIR‐II) photons hold great promise for non‐invasive optical imaging, food analysis, and optical communication. However, designing broadband NIR‐II materials with high efficiency and thermal stability remains a significant challenge. Here, a highly efficient and thermally stable NIR‐II luminescent ceramic Li <jats:sub>1.975</jats:sub> Na "
   },
   {
+    "title": "Heteroatom‐Modulated Aggregation of Diketopyrrolopyrrole Derivatives by Single‐Atom Substitution to Construct NIR‐II‐Absorbing Photothermal Agents With Over 90% Efficiency",
+    "journal": "Angewandte Chemie Int. Ed.",
+    "date": "2026-11-23",
+    "doi": "10.1002/anie.anie-26-23101",
+    "score": 30.0,
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.anie-26-23101?af=R",
+    "abstract": "Angewandte Chemie International Edition, EarlyView."
+  },
+  {
+    "title": "NIR-II polymethine fluorophores for brain theranostics: Molecular design, photophysical optimization, and biomedical applications",
+    "journal": "Coordination Chemistry Reviews",
+    "date": "2026-11-23",
+    "doi": "10.1016/j.ccr.2026.218800",
+    "score": 24.0,
+    "url": "https://doi.org/10.1016/j.ccr.2026.218800",
+    "abstract": "（无摘要）"
+  },
+  {
     "title": "Phonon-assisted endothermic triplet sensitization enables record NIR-II-to-visible-light photon upconversion",
     "journal": "Science Advances",
     "date": "2026-11-20",
@@ -745,15 +781,6 @@
     "score": 39.5,
     "url": "https://doi.org/10.1126/sciadv.aek1536",
     "abstract": "<jats:p> Near-infrared-to-visible triplet−triplet annihilation photon upconversion (TTA-UC) enables harvesting low-energy photons; however, extending nanocrystal-sensitized TTA-UC into the second near-infrared window (NIR-II) remains challenging because triplet sensitization is thermodynamically disfavored under sub-triplet excitation. Here, we demonstrate that lead-free AgBiS <jats:sub>2</jats:su"
-  },
-  {
-    "title": "Asymmetric N,O-Centered Stable Diradical Nanoparticles for NIR-II Fluorescence Imaging-Guided Photothermal Tumor Therapy",
-    "journal": "Bioconjugate Chemistry",
-    "date": "2026-11-2",
-    "doi": "10.1021/acs.bioconjchem.6c00379",
-    "score": 63.0,
-    "url": "https://doi.org/10.1021/acs.bioconjchem.6c00379",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Stable organic radicals provide distinctive open-shell platforms for near-infrared fluorescence, but their use in NIR-II fluorescence imaging-guided photothermal therapy remains limited. Herein, we report an asymmetric N,O-centered Blatter−phenoxyl diradical (BP) and its nanoparticle formulation (BP-NPs), a water-dispersible nanoplatform prepared by encaps"
   },
   {
     "title": "Organic Upconversion Devices for NIR–II Biometric Sensing and Imaging Enabled by an Isomerically Engineered Narrow-Bandgap Quinoidal Polymer",
@@ -765,6 +792,15 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>The limited availability of organic donor materials absorbing beyond 1000 nm fundamentally limits the development of solution-processed photodetectors and upconversion devices (UCDs) in the second near-infrared (NIR-II) window. Herein, we report DPP-TbT, a narrow-bandgap alternating copolymer realized through isomeric engineering of the thiophene backbone."
   },
   {
+    "title": "Asymmetric N,O-Centered Stable Diradical Nanoparticles for NIR-II Fluorescence Imaging-Guided Photothermal Tumor Therapy",
+    "journal": "Bioconjugate Chemistry",
+    "date": "2026-11-2",
+    "doi": "10.1021/acs.bioconjchem.6c00379",
+    "score": 63.0,
+    "url": "https://doi.org/10.1021/acs.bioconjchem.6c00379",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Stable organic radicals provide distinctive open-shell platforms for near-infrared fluorescence, but their use in NIR-II fluorescence imaging-guided photothermal therapy remains limited. Herein, we report an asymmetric N,O-centered Blatter−phenoxyl diradical (BP) and its nanoparticle formulation (BP-NPs), a water-dispersible nanoplatform prepared by encaps"
+  },
+  {
     "title": "Physiologically relevant nanoprobe mitigates CSF-induced quenching of ICG for NIR-II imaging and reveals associations between hemodynamic-lymphodynamic states and CSF tracer clearance dynamics",
     "journal": "Journal of Nanobiotechnology",
     "date": "2026-11-19",
@@ -772,15 +808,6 @@
     "score": 28.0,
     "url": "https://doi.org/10.1186/s12951-026-05236-x",
     "abstract": "（无摘要）"
-  },
-  {
-    "title": "Heavily Cr3+-Doped LiSc(WO4)2 Dual-Functional Compound as an Ultrabroadband NIR-II Phosphor and Intense Purple Pigment",
-    "journal": "Inorganic Chemistry",
-    "date": "2026-11-18",
-    "doi": "10.1021/acs.inorgchem.6c05313",
-    "score": 35.0,
-    "url": "https://doi.org/10.1021/acs.inorgchem.6c05313",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Optical properties of luminescent materials are usually affected by dopant concentration. In this work, ultrabroadband NIR-II emission and vivid purple body color are simultaneously obtained in LiSc1–xCrx(WO4)2 (x = 0–1.0) compounds with high Cr3+ concentration. At a high optimal concentration of x = 0.20, the corresponding PL spectrum upon 520 nm excitati"
   },
   {
     "title": "Asymmetric NIR-II Voltage-Sensitive Dyes Enable Through-Skull Single-Cell Voltage Recordings of Neurons",
@@ -792,13 +819,13 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Optical measurements of neuronal membrane voltage in vivo are limited by light scattering at visible wavelengths. Fluorophores operating in the second near-infrared window (NIR-II) offer improved tissue penetration; however, the reported NIR-II dyes generally lack voltage sensitivity because their dynamic symmetric structures disfavor field-sensitive charg"
   },
   {
-    "title": "Click-Functionalizable Tetrathiafulvalene-Tetrathiolate Diradicaloids as Modular NIR-II Fluorophores",
-    "journal": "Journal of the American Chemical Society",
-    "date": "2026-11-17",
-    "doi": "10.1021/jacs.6c20189",
-    "score": 47.0,
-    "url": "https://doi.org/10.1021/jacs.6c20189",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Near-infrared (NIR) emissive fluorophores are appealing for biological imaging and sensing applications, particularly in the lower-energy NIR-II region (1000–1700 nm). Compared to light in the visible and NIR-I regions, NIR-II light undergoes less absorption and scattering by biological tissues, enabling deeper tissue penetration and higher imaging resolut"
+    "title": "Heavily Cr3+-Doped LiSc(WO4)2 Dual-Functional Compound as an Ultrabroadband NIR-II Phosphor and Intense Purple Pigment",
+    "journal": "Inorganic Chemistry",
+    "date": "2026-11-18",
+    "doi": "10.1021/acs.inorgchem.6c05313",
+    "score": 35.0,
+    "url": "https://doi.org/10.1021/acs.inorgchem.6c05313",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Optical properties of luminescent materials are usually affected by dopant concentration. In this work, ultrabroadband NIR-II emission and vivid purple body color are simultaneously obtained in LiSc1–xCrx(WO4)2 (x = 0–1.0) compounds with high Cr3+ concentration. At a high optimal concentration of x = 0.20, the corresponding PL spectrum upon 520 nm excitati"
   },
   {
     "title": "Orthogonal Self‐Assembled Two‐Dimensional Charge‐Transfer Cocrystals With Superior Photothermal Stability for Low‐Loss NIR‐II Waveguiding and Epitaxial Heterostructure Fabrication",
@@ -808,6 +835,15 @@
     "score": 48.0,
     "url": "https://doi.org/10.1002/adma.75755",
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Low‐dimensional organic near‐infrared (NIR) crystals hold tremendous potential for integrated photonics. However, simultaneously achieving two‐dimensional (2D) structural growth and low‐loss waveguiding within the NIR‐II region remains a formidable challenge due to one‐dimensional (1D) packing tendencies imposed by strong charge transfer (CT) interactions."
+  },
+  {
+    "title": "Click-Functionalizable Tetrathiafulvalene-Tetrathiolate Diradicaloids as Modular NIR-II Fluorophores",
+    "journal": "Journal of the American Chemical Society",
+    "date": "2026-11-17",
+    "doi": "10.1021/jacs.6c20189",
+    "score": 47.0,
+    "url": "https://doi.org/10.1021/jacs.6c20189",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Near-infrared (NIR) emissive fluorophores are appealing for biological imaging and sensing applications, particularly in the lower-energy NIR-II region (1000–1700 nm). Compared to light in the visible and NIR-I regions, NIR-II light undergoes less absorption and scattering by biological tissues, enabling deeper tissue penetration and higher imaging resolut"
   },
   {
     "title": "Furan π Bridge Strengthens Conformation Locking in Asymmetric D‐A‐π‐D NIR‐II AIEgens for High‐Efficiency Photothermal/NO Synergistic Therapy",
@@ -846,15 +882,6 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Near-infrared second-window fluorescence imaging (NIR-II FI)-guided synergistic photothermal therapy (PTT) and type-I photodynamic therapy (PDT) hold great promise for noninvasive tumor treatment. However, it is remains highly challenging to develop phototheranostic agents with desired performances, and the systematic exploration of naphthalene diimide (ND"
   },
   {
-    "title": "Coordination chemistry of NIR-II chromophore–metal hybrids for deep-tissue cancer theranostics",
-    "journal": "Dalton Transactions",
-    "date": "2026-11-10",
-    "doi": "10.1039/d6dt01459c",
-    "score": 43.0,
-    "url": "https://doi.org/10.1039/d6dt01459c",
-    "abstract": "Coordination of near infrared (NIR) responsive chromophores to transition-metal centers provides a strategy for combining long-wavelength light harvesting with metal-mediated excited-state control. Cyanine dyes, boron dipyrromethenes (BODIPYs), diketopyrrolopyrroles, and other π-extended analogues show intense NIR absorption and fluorescence but frequently suffer from insufficient photostability a"
-  },
-  {
     "title": "ROS-responsive NIR-II-trackable tea polyphenol-based LYTAC nanotheranostics for precision protein degradation and endometrial receptivity improvement in PCOS",
     "journal": "Journal of Nanobiotechnology",
     "date": "2026-11-10",
@@ -862,6 +889,15 @@
     "score": 28.0,
     "url": "https://doi.org/10.1186/s12951-026-05221-4",
     "abstract": "（无摘要）"
+  },
+  {
+    "title": "Coordination chemistry of NIR-II chromophore–metal hybrids for deep-tissue cancer theranostics",
+    "journal": "Dalton Transactions",
+    "date": "2026-11-10",
+    "doi": "10.1039/d6dt01459c",
+    "score": 43.0,
+    "url": "https://doi.org/10.1039/d6dt01459c",
+    "abstract": "Coordination of near infrared (NIR) responsive chromophores to transition-metal centers provides a strategy for combining long-wavelength light harvesting with metal-mediated excited-state control. Cyanine dyes, boron dipyrromethenes (BODIPYs), diketopyrrolopyrroles, and other π-extended analogues show intense NIR absorption and fluorescence but frequently suffer from insufficient photostability a"
   },
   {
     "title": "A Dual‐Locked and H2S‐NO Tandem‐Activatable NIR‐II Nanoagent for Colon Cancer Theranostics",
@@ -910,15 +946,6 @@
   },
   {
     "title": "Aromaticity Engineering of Hybrid Cyanine Dyes for Metabolic Labeling and Bioorthogonal NIR‐II Imaging of Gut Microbiota",
-    "journal": "Angewandte Chemie",
-    "date": "2026-10-4",
-    "doi": "10.1002/ange.7816959",
-    "score": 43.5,
-    "url": "https://doi.org/10.1002/ange.7816959",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>In the context of diabetes, host immune dysfunction and microcirculation damage significantly increase the susceptibility to bacterial infection. Therefore, the development of high‐performance molecular imaging tools to dynamically track the migration and colonization of bacteria in deep living tissues is crucial to distinguish pathology‐associated behavio"
-  },
-  {
-    "title": "Aromaticity Engineering of Hybrid Cyanine Dyes for Metabolic Labeling and Bioorthogonal NIR‐II Imaging of Gut Microbiota",
     "journal": "Angewandte Chemie International Edition",
     "date": "2026-10-4",
     "doi": "10.1002/anie.7816959",
@@ -927,13 +954,13 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>In the context of diabetes, host immune dysfunction and microcirculation damage significantly increase the susceptibility to bacterial infection. Therefore, the development of high‐performance molecular imaging tools to dynamically track the migration and colonization of bacteria in deep living tissues is crucial to distinguish pathology‐associated behavio"
   },
   {
-    "title": "Correction to “NIR‐II Absorbed Dithienopyrrole‐Benzobisthiadiazole Based Nanosystems for Autophagy Inhibition and Calcium Overload Enhanced Photothermal Therapy”",
-    "journal": "Small",
-    "date": "2026-10-29",
-    "doi": "10.1002/smll.76404",
-    "score": 26.0,
-    "url": "https://doi.org/10.1002/smll.76404",
-    "abstract": "（无摘要）"
+    "title": "Aromaticity Engineering of Hybrid Cyanine Dyes for Metabolic Labeling and Bioorthogonal NIR‐II Imaging of Gut Microbiota",
+    "journal": "Angewandte Chemie",
+    "date": "2026-10-4",
+    "doi": "10.1002/ange.7816959",
+    "score": 43.5,
+    "url": "https://doi.org/10.1002/ange.7816959",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>In the context of diabetes, host immune dysfunction and microcirculation damage significantly increase the susceptibility to bacterial infection. Therefore, the development of high‐performance molecular imaging tools to dynamically track the migration and colonization of bacteria in deep living tissues is crucial to distinguish pathology‐associated behavio"
   },
   {
     "title": "Highly Emissive NIR-II Unimolecular Micelles via a Core–Cap Synthetic Strategy for Deep-Tissue Imaging and Image-Guided Surgery",
@@ -943,6 +970,15 @@
     "score": 69.0,
     "url": "https://doi.org/10.1021/acsnano.6c13533",
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>High-performance fluorescence imaging in the second near-infrared (NIR-II, 1000–1700 nm) window holds promise for deep-tissue optical diagnostics. However, simultaneously achieving high fluorescence quantum yields (QYs) and ultrasmall dimensions in physiological aqueous environments remains a fundamental challenge. Here, we report a de novo core–cap synthe"
+  },
+  {
+    "title": "Correction to “NIR‐II Absorbed Dithienopyrrole‐Benzobisthiadiazole Based Nanosystems for Autophagy Inhibition and Calcium Overload Enhanced Photothermal Therapy”",
+    "journal": "Small",
+    "date": "2026-10-29",
+    "doi": "10.1002/smll.76404",
+    "score": 26.0,
+    "url": "https://doi.org/10.1002/smll.76404",
+    "abstract": "（无摘要）"
   },
   {
     "title": "Establishing Oxime as a Bioresponsive Group on Naphthalene Diimide: Visual Bacterial Classification and NIR-II Photothermal Antibacterial",
@@ -963,15 +999,6 @@
     "abstract": "Abstract NIR‐II fluorescent probes are powerful tools for advanced imaging, with performance governed by molar extinction coefficient (ε), quantum yield (Φ), and brightness (ε × Φ). However, achieving high brightness remains a major challenge. Here we report SCU‐OX‐Hex, a D–A–D probe with an O‐xanthene acceptor and an N‐alkylated aniline donor. Elongating the N‐alkyl chain enhances Φ and brightnes"
   },
   {
-    "title": "Shape‐Tunable Nanocellulose‐Based Fluorescent Nanoprobes for In Vivo NIR‐II Fluorescence Imaging",
-    "journal": "Small",
-    "date": "2026-10-28",
-    "doi": "10.1002/smll.76484",
-    "score": 51.5,
-    "url": "https://doi.org/10.1002/smll.76484",
-    "abstract": "Elongated nanoparticles offer distinct advantages over spherical nanoparticles in bioimaging applications, particularly due to their extended in vivo retention time. In this study, we for the first time demonstrate the utilization of cellulose nanocrystals (CNCs) as template carriers along with their surface aldehyde functional groups, via in situ growth and surface covalent bonding, to construct "
-  },
-  {
     "title": "Novel NIR-II Imaging Reveals Gut-First, Brain-Later Inorganic Mercury Signals with Structural Injury in Zebrafish",
     "journal": "Environmental Science &amp; Technology",
     "date": "2026-10-28",
@@ -979,6 +1006,15 @@
     "score": 43.5,
     "url": "https://doi.org/10.1021/acs.est.6c10425",
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>Mercury (Hg) neurotoxicity has generally been assessed by organic methylmercury, whereas inorganic mercury [Hg(II)] is often considered less likely to cause direct brain exposure. Conventional approaches cannot resolve the in vivo spatiotemporal distribution of Hg(II) across tissues. In this study, we first developed an Hg(II)-responsive aggregation-induce"
+  },
+  {
+    "title": "Shape‐Tunable Nanocellulose‐Based Fluorescent Nanoprobes for In Vivo NIR‐II Fluorescence Imaging",
+    "journal": "Small",
+    "date": "2026-10-28",
+    "doi": "10.1002/smll.76484",
+    "score": 51.5,
+    "url": "https://doi.org/10.1002/smll.76484",
+    "abstract": "Elongated nanoparticles offer distinct advantages over spherical nanoparticles in bioimaging applications, particularly due to their extended in vivo retention time. In this study, we for the first time demonstrate the utilization of cellulose nanocrystals (CNCs) as template carriers along with their surface aldehyde functional groups, via in situ growth and surface covalent bonding, to construct "
   },
   {
     "title": "Balancing localized and charge-transfer excited states in Dithieno[3,2-b:2′,3′-d]pyrrole-based NIR-II AIE photosensitizers for low power phototheranostics",
@@ -999,15 +1035,6 @@
     "abstract": "<jats:title>Abstract</jats:title> <jats:p>“One-for-all” phototheranostics with the second near-infrared window (NIR-II) emission have garnered great enthusiasm for seamlessly integrating superb imaging and high-efficiency therapy into a single formula. However, it is still a nontrivial conundrum to achieve balanced excited-state energy dissipation to guarantee high NIR-II brightness, photothermal "
   },
   {
-    "title": "Perfluoroalkyl Anion Strategy to Construct Anion–π+ Type NIR-II Phototheranostic Agents for Enhanced Tumor Immunotherapy via Necroptosis/Ferroptosis",
-    "journal": "Journal of the American Chemical Society",
-    "date": "2026-10-22",
-    "doi": "10.1021/jacs.6c13137",
-    "score": 51.0,
-    "url": "https://doi.org/10.1021/jacs.6c13137",
-    "abstract": "Abstract Anion-π+ photosensitizers (PSs) possess exceptional reactive oxygen species (ROS) generation and precise organelle targeting that could disrupt intracellular metabolic homeostasis and induce nonapoptotic cell death, offering unique advantages in overcoming immunosuppression. However, previous reports mainly focused on modifying the π+ core but often overlooked the crucial role of anions. "
-  },
-  {
     "title": "A Water-soluble NIR-II Polyzwitterionic Aza Boron Dipyrromethene Probe with Prolonged Blood Circulation for High-contrast Vascular Imaging",
     "journal": "Chinese Journal of Polymer Science",
     "date": "2026-10-22",
@@ -1015,6 +1042,15 @@
     "score": 31.0,
     "url": "https://doi.org/10.1007/s10118-026-3797-0",
     "abstract": "（无摘要）"
+  },
+  {
+    "title": "Perfluoroalkyl Anion Strategy to Construct Anion–π+ Type NIR-II Phototheranostic Agents for Enhanced Tumor Immunotherapy via Necroptosis/Ferroptosis",
+    "journal": "Journal of the American Chemical Society",
+    "date": "2026-10-22",
+    "doi": "10.1021/jacs.6c13137",
+    "score": 51.0,
+    "url": "https://doi.org/10.1021/jacs.6c13137",
+    "abstract": "Abstract Anion-π+ photosensitizers (PSs) possess exceptional reactive oxygen species (ROS) generation and precise organelle targeting that could disrupt intracellular metabolic homeostasis and induce nonapoptotic cell death, offering unique advantages in overcoming immunosuppression. However, previous reports mainly focused on modifying the π+ core but often overlooked the crucial role of anions. "
   },
   {
     "title": "Boosting NIR-II Luminescence via Ca2+-Formed Band Structure Modulation in Lanthanide-Doped Nanoparticles for Deep-Tissue Bioimaging",
@@ -1116,13 +1152,13 @@
     "abstract": "（无摘要）"
   },
   {
-    "title": "Topological Engineering of NIR‐II Emissive Conjugated Oligomers With Unexpected Excited‐State Manifolds for Efficient Phototheranostics and Cancer Immunotherapy",
-    "journal": "Angewandte Chemie",
+    "title": "A Versatile Aza-BODIPY-Based Activatable Probe for High-Contrast NIR-II Biosensing",
+    "journal": "Analytical Chemistry",
     "date": "2026-10-10",
-    "doi": "10.1002/ange.2484646",
-    "score": 64.0,
-    "url": "https://doi.org/10.1002/ange.2484646",
-    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Phototheranostic agents operating in the second near‐infrared (NIR‐II) window hold great potential for precision cancer therapy, yet the rational regulation of excited‐state processes to simultaneously optimize fluorescence and phototherapeutic performances remains a fundamental challenge. Herein, we report a topology‐driven excited‐state engineering strat"
+    "doi": "10.1021/acs.analchem.6c04759",
+    "score": 54.0,
+    "url": "https://doi.org/10.1021/acs.analchem.6c04759",
+    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Activatable molecular probes in the second near-infrared (NIR-II, 900−1700 nm) window are sought-after for in vivo optical imaging and biosensing. However, current molecular skeletons are confined to a limited range of dye systems, including cyanine, hemicyanine, and xanthene derivatives. Herein, we report a series of ortho-halogenated phenol-conjugated az"
   },
   {
     "title": "Topological Engineering of NIR‐II Emissive Conjugated Oligomers With Unexpected Excited‐State Manifolds for Efficient Phototheranostics and Cancer Immunotherapy",
@@ -1134,13 +1170,13 @@
     "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Phototheranostic agents operating in the second near‐infrared (NIR‐II) window hold great potential for precision cancer therapy, yet the rational regulation of excited‐state processes to simultaneously optimize fluorescence and phototherapeutic performances remains a fundamental challenge. Herein, we report a topology‐driven excited‐state engineering strat"
   },
   {
-    "title": "A Versatile Aza-BODIPY-Based Activatable Probe for High-Contrast NIR-II Biosensing",
-    "journal": "Analytical Chemistry",
+    "title": "Topological Engineering of NIR‐II Emissive Conjugated Oligomers With Unexpected Excited‐State Manifolds for Efficient Phototheranostics and Cancer Immunotherapy",
+    "journal": "Angewandte Chemie",
     "date": "2026-10-10",
-    "doi": "10.1021/acs.analchem.6c04759",
-    "score": 54.0,
-    "url": "https://doi.org/10.1021/acs.analchem.6c04759",
-    "abstract": "<jats:title>Abstract</jats:title> <jats:p>Activatable molecular probes in the second near-infrared (NIR-II, 900−1700 nm) window are sought-after for in vivo optical imaging and biosensing. However, current molecular skeletons are confined to a limited range of dye systems, including cyanine, hemicyanine, and xanthene derivatives. Herein, we report a series of ortho-halogenated phenol-conjugated az"
+    "doi": "10.1002/ange.2484646",
+    "score": 64.0,
+    "url": "https://doi.org/10.1002/ange.2484646",
+    "abstract": "<jats:title>ABSTRACT</jats:title> <jats:p>Phototheranostic agents operating in the second near‐infrared (NIR‐II) window hold great potential for precision cancer therapy, yet the rational regulation of excited‐state processes to simultaneously optimize fluorescence and phototherapeutic performances remains a fundamental challenge. Herein, we report a topology‐driven excited‐state engineering strat"
   },
   {
     "title": "Biodegradable Hybrid Scaffolds Integrating Synergistic Chemical and NIR‐II Photothermal Antibacterial Activity",
@@ -1315,15 +1351,6 @@
   },
   {
     "title": "One‐End‐Truncated Au 52 and Au 70 Quantum Rods: High‐Quantum‐Yield NIR‐II Emitters With Aspect‐Ratio‐Dominated Photophysics",
-    "journal": "Angewandte Chemie International Edition",
-    "date": "2026-09-01",
-    "doi": "10.1002/anie.1815171",
-    "score": 42.5,
-    "url": "https://doi.org/10.1002/anie.1815171",
-    "abstract": "ABSTRACT Precise control over absorption/emission in NIR‐II (1000–1700 nm) is essential for advancing photonic technologies. Atomically precise gold quantum rods (QRs) provide a structurally well‐defined platform for fine‐tuning NIR‐II anisotropic excitonic behavior at the atomic level. In this study, we report Au 52 (PET) 38 and Au 70 (PET) 50 (PET = 2‐phenylethanethiolate) as members of a distin"
-  },
-  {
-    "title": "One‐End‐Truncated Au 52 and Au 70 Quantum Rods: High‐Quantum‐Yield NIR‐II Emitters With Aspect‐Ratio‐Dominated Photophysics",
     "journal": "Angewandte Chemie",
     "date": "2026-09-01",
     "doi": "10.1002/ange.1815171",
@@ -1332,13 +1359,13 @@
     "abstract": "ABSTRACT Precise control over absorption/emission in NIR‐II (1000–1700 nm) is essential for advancing photonic technologies. Atomically precise gold quantum rods (QRs) provide a structurally well‐defined platform for fine‐tuning NIR‐II anisotropic excitonic behavior at the atomic level. In this study, we report Au 52 (PET) 38 and Au 70 (PET) 50 (PET = 2‐phenylethanethiolate) as members of a distin"
   },
   {
-    "title": "Facile construction of an organic-inorganic PO@Ag₂S/CuS hybrid nanoprobe with GLS-responsive NIR-II fluorescence",
-    "journal": "Inorganic Chemistry Communications",
+    "title": "One‐End‐Truncated Au 52 and Au 70 Quantum Rods: High‐Quantum‐Yield NIR‐II Emitters With Aspect‐Ratio‐Dominated Photophysics",
+    "journal": "Angewandte Chemie International Edition",
     "date": "2026-09-01",
-    "doi": "10.1016/j.inoche.2026.117530",
-    "score": 22.0,
-    "url": "https://doi.org/10.1016/j.inoche.2026.117530",
-    "abstract": "（无摘要）"
+    "doi": "10.1002/anie.1815171",
+    "score": 42.5,
+    "url": "https://doi.org/10.1002/anie.1815171",
+    "abstract": "ABSTRACT Precise control over absorption/emission in NIR‐II (1000–1700 nm) is essential for advancing photonic technologies. Atomically precise gold quantum rods (QRs) provide a structurally well‐defined platform for fine‐tuning NIR‐II anisotropic excitonic behavior at the atomic level. In this study, we report Au 52 (PET) 38 and Au 70 (PET) 50 (PET = 2‐phenylethanethiolate) as members of a distin"
   },
   {
     "title": "Se-sensitized NIR-II merocyanine photosensitizer for mitochondria-targeted Type I photodynamic therapy of breast cancer in mice",
@@ -1347,6 +1374,15 @@
     "doi": "10.1016/j.jcis.2026.141524",
     "score": 35.0,
     "url": "https://doi.org/10.1016/j.jcis.2026.141524",
+    "abstract": "（无摘要）"
+  },
+  {
+    "title": "Facile construction of an organic-inorganic PO@Ag₂S/CuS hybrid nanoprobe with GLS-responsive NIR-II fluorescence",
+    "journal": "Inorganic Chemistry Communications",
+    "date": "2026-09-01",
+    "doi": "10.1016/j.inoche.2026.117530",
+    "score": 22.0,
+    "url": "https://doi.org/10.1016/j.inoche.2026.117530",
     "abstract": "（无摘要）"
   },
   {
@@ -1396,21 +1432,21 @@
   },
   {
     "title": "Accelerating Intramolecular Nonradiative Decay via GSH‐Triggered Reassembly of Semiconducting Polymer Nanoprobes for Activatable NIR‐II Phototheranostics",
-    "journal": "Angewandte Chemie Int. Ed.",
-    "date": "2026-08-26",
-    "doi": "10.1002/anie.2537165",
-    "score": 38.0,
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2537165?af=R",
-    "abstract": "Angewandte Chemie International Edition, EarlyView."
-  },
-  {
-    "title": "Accelerating Intramolecular Nonradiative Decay via GSH‐Triggered Reassembly of Semiconducting Polymer Nanoprobes for Activatable NIR‐II Phototheranostics",
     "journal": "Angewandte Chemie",
     "date": "2026-08-26",
     "doi": "10.1002/ange.2537165",
     "score": 64.0,
     "url": "https://doi.org/10.1002/ange.2537165",
     "abstract": "ABSTRACT The development of activatable near‐infrared‐II (NIR‐II) photoacoustic and photothermal probes is of great significance for advancing precision phototheranostics toward deep‐seated diseases. Despite our preliminary success in enabling semiconducting polymer nanoprobes (SPNs)‐based activatable NIR‐II photoacoustic imaging (PAI) and photothermal therapy (PTT), this design strategy still req"
+  },
+  {
+    "title": "Accelerating Intramolecular Nonradiative Decay via GSH‐Triggered Reassembly of Semiconducting Polymer Nanoprobes for Activatable NIR‐II Phototheranostics",
+    "journal": "Angewandte Chemie Int. Ed.",
+    "date": "2026-08-26",
+    "doi": "10.1002/anie.2537165",
+    "score": 38.0,
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.2537165?af=R",
+    "abstract": "Angewandte Chemie International Edition, EarlyView."
   },
   {
     "title": "Advances in polymer-based NIR-II fluorescent probes and their biomedical applications",
@@ -1458,24 +1494,6 @@
     "abstract": "While there is a significant amount of near-infrared (NIR) fluorophores emerging in the literature, organic molecules absorbing in the NIR-II window (1000 nm to 1700 nm) are relatively under-represented. To satisfy the need to shift the optical properties further into the NIR for utilisation in bioimaging, clever synthetic strategies and structural design are required. Following the adapted report"
   },
   {
-    "title": "An Intelligent AIEgen-Functionalized Hyaluronic Acid Nanocarrier for NIR-II Imaging-Guided and Stimuli-Regulated Rheumatoid Arthritis Theranostics",
-    "journal": "ChemRxiv",
-    "date": "2026-08-03",
-    "doi": "10.26434/chemrxiv.15006917/v1",
-    "score": 42.0,
-    "url": "https://doi.org/10.26434/chemrxiv.15006917/v1",
-    "abstract": "Rheumatoid arthritis (RA) remains difficult to manage because of insufficient lesion visualization, limited targeted intervention against multiple pathological processes, and uncontrolled therapeutic activation. Conventional theranostic nanomedicines often require co-loading of multiple functional components, increasing formulation complexity while underutilizing the carrier itself. Herein, we rep"
-  },
-  {
-    "title": "Engineering Ultrastable Intrinsic Radicals: Graphene Quantum Dots With NIR‐II Emission for Dynamic Deep‐Tissue Bioimaging",
-    "journal": "Advanced Science",
-    "date": "2026-08-03",
-    "doi": "10.1002/advs.76970",
-    "score": 59.0,
-    "url": "https://doi.org/10.1002/advs.76970",
-    "abstract": "Stable radicals in carbon-based materials have witnessed great consideration in the field of photonic and quantum information technologies, yet their development has been hindered by inherent instability arising from high reactivity. Here, we demonstrate the stabilization of intrinsic radicals within graphene quantum dots (GQDs) synthesized via two-dimensional polymerization of perylene derivative"
-  },
-  {
     "title": "NIR‐II Protein‐Escaping Dyes Enable High‐Contrast and Long‐Term Prognosis Evaluation of Flap Transplantation",
     "journal": "Advanced Materials",
     "date": "2026-08-03",
@@ -1492,6 +1510,24 @@
     "score": 28.0,
     "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.73860?af=R",
     "abstract": "Advanced Materials, Volume 38, Issue 43, 3 August 2026."
+  },
+  {
+    "title": "An Intelligent AIEgen-Functionalized Hyaluronic Acid Nanocarrier for NIR-II Imaging-Guided and Stimuli-Regulated Rheumatoid Arthritis Theranostics",
+    "journal": "ChemRxiv",
+    "date": "2026-08-03",
+    "doi": "10.26434/chemrxiv.15006917/v1",
+    "score": 42.0,
+    "url": "https://doi.org/10.26434/chemrxiv.15006917/v1",
+    "abstract": "Rheumatoid arthritis (RA) remains difficult to manage because of insufficient lesion visualization, limited targeted intervention against multiple pathological processes, and uncontrolled therapeutic activation. Conventional theranostic nanomedicines often require co-loading of multiple functional components, increasing formulation complexity while underutilizing the carrier itself. Herein, we rep"
+  },
+  {
+    "title": "Engineering Ultrastable Intrinsic Radicals: Graphene Quantum Dots With NIR‐II Emission for Dynamic Deep‐Tissue Bioimaging",
+    "journal": "Advanced Science",
+    "date": "2026-08-03",
+    "doi": "10.1002/advs.76970",
+    "score": 59.0,
+    "url": "https://doi.org/10.1002/advs.76970",
+    "abstract": "Stable radicals in carbon-based materials have witnessed great consideration in the field of photonic and quantum information technologies, yet their development has been hindered by inherent instability arising from high reactivity. Here, we demonstrate the stabilization of intrinsic radicals within graphene quantum dots (GQDs) synthesized via two-dimensional polymerization of perylene derivative"
   },
   {
     "title": "Engineering Polarons for Circumventing Energy Gap Law: Nd‐doped CdTe Quantum Dots With High‐efficiency Emission at 1730 nm for NIR‐IIb/c Bioimaging",
@@ -1530,15 +1566,6 @@
     "abstract": "Pancreatic cancer is a highly immunosuppressive “cold” tumor that typically fails to achieve satisfactory immunotherapy outcomes. Photoimmunotherapy represents a preeminent cancer treatment strategy that combines the advantages of noninvasive phototherapy and drug-free immunotherapy. However, recently reported phototherapeutic materials predominantly respond to visible light via the oxygen-depende"
   },
   {
-    "title": "Bright NIR‐II AIEgens Enabled by Hydrogen‐Bond‐Assisted Conformational Locking for In Vivo Ischemia Imaging",
-    "journal": "Advanced Functional Materials",
-    "date": "2026-07-29",
-    "doi": "10.1002/adfm.77346",
-    "score": 56.0,
-    "url": "https://doi.org/10.1002/adfm.77346",
-    "abstract": "ABSTRACT Early and highly sensitive detection of ischemia‐reperfusion injury (IRI) remains a major challenge in clinical diagnosis. In this context, the second near‐infrared (NIR‐II) fluorescence imaging has been recognized as a powerful approach with the benefits of deep tissue penetration and high contrast. However, developing NIR‐II fluorophores that simultaneously exhibit large absorption coef"
-  },
-  {
     "title": "Tailoring Photonic Landscape: Nanoengineering Empowers NIR‐II Lanthanide Luminescence for Versatile Biomedical Applications",
     "journal": "Small Methods",
     "date": "2026-07-29",
@@ -1546,5 +1573,14 @@
     "score": 38.5,
     "url": "https://doi.org/10.1002/smtd.70914",
     "abstract": "The second near-infrared (NIR-II, 1000-2500 nm) imaging technology has enabled high-resolution deep-tissue biomedical applications due to its less photon scattering and minimized autofluorescence. Among various NIR-II fluorescent probes, lanthanide-based nanocrystals represent one of the most promising NIR-II luminescent nanoplatforms owing to their narrow emission bandwidth, tunable luminescent l"
+  },
+  {
+    "title": "Bright NIR‐II AIEgens Enabled by Hydrogen‐Bond‐Assisted Conformational Locking for In Vivo Ischemia Imaging",
+    "journal": "Advanced Functional Materials",
+    "date": "2026-07-29",
+    "doi": "10.1002/adfm.77346",
+    "score": 56.0,
+    "url": "https://doi.org/10.1002/adfm.77346",
+    "abstract": "ABSTRACT Early and highly sensitive detection of ischemia‐reperfusion injury (IRI) remains a major challenge in clinical diagnosis. In this context, the second near‐infrared (NIR‐II) fluorescence imaging has been recognized as a powerful approach with the benefits of deep tissue penetration and high contrast. However, developing NIR‐II fluorophores that simultaneously exhibit large absorption coef"
   }
 ]
